@@ -1,10 +1,11 @@
 {
-    "name": "ibexa/fieldtype-matrix",
+    "name": "se7enxweb/fieldtype-matrix",
     "description": "Repository dedicated to Matrix Field Type for eZ Platform",
     "type": "library",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-matrix-fieldtype": "*"
+        "ezsystems/ezplatform-matrix-fieldtype": "*",
+        "ibexa/fieldtype-matrix": "*"
     },
     "autoload": {
         "psr-4": {
@@ -19,7 +20,7 @@
         }
     },
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ext-json": "*",
         "ext-libxml": "*",
         "ext-simplexml": "*",
