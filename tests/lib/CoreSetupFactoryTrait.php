@@ -29,7 +29,7 @@ trait CoreSetupFactoryTrait
     protected function loadCoreSettings(ContainerBuilder $containerBuilder): void
     {
         // @todo refactor when refactoring SetupFactory to avoid hardcoding package path
-        $kernelRootDir = realpath(__DIR__ . '/../../vendor/se7enxweb/exponential-platform-dxp-core');
+        $kernelRootDir = realpath(__DIR__ . '/../../vendor/ibexa/core');
         if (false === $kernelRootDir) {
             throw new RuntimeException('Unable to find the ibexa/core package directory');
         }
