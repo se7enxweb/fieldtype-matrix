@@ -2,7 +2,7 @@
     "name": "se7enxweb/fieldtype-matrix",
     "description": "Repository dedicated to Matrix Field Type for eZ Platform",
     "type": "library",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "replace": {
         "ezsystems/ezplatform-matrix-fieldtype": "*",
         "ibexa/fieldtype-matrix": "^6.0"
@@ -45,7 +45,6 @@
         "ibexa/fieldtype-richtext": "~6.0.x-dev",
         "ibexa/http-cache": "~6.0.x-dev",
         "ibexa/notifications": "~6.0.x-dev",
-        "ibexa/phpstan": "~6.0.x-dev",
         "ibexa/rector": "~6.0.x-dev",
         "ibexa/rest": "~6.0.x-dev",
         "ibexa/search": "~6.0.x-dev",
